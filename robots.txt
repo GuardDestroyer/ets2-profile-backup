@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guarddestroyer.github.io/ets2-profile-backup/sitemap.xml
